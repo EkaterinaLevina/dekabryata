@@ -263,17 +263,21 @@
   }
 
   #rus-trainer-tilda-widget .cr-card-title {
-    margin: 0 0 0.25rem 0;
+    margin: 0;
     font-size: 1.05rem;
     color: #26008C;
-    line-height: 1.3;
+    line-height: 1.35;
   }
 
-  #rus-trainer-tilda-widget .cr-card-sub {
-    margin: 0;
-    font-size: 0.84rem;
-    font-style: italic;
-    color: #52525b;
+  #rus-trainer-tilda-widget .cr-part-heading {
+    margin: 0.9rem 0 0.55rem 0;
+    padding: 0.35rem 0.75rem;
+    background: #f3f0ff;
+    border-left: 4px solid #26008C;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    font-weight: bold;
+    color: #26008C;
   }
 
   #rus-trainer-tilda-widget .cr-local-mode-bar {
@@ -301,7 +305,8 @@
     border-radius: 10px;
     padding: 0.65rem 0.85rem;
     margin-bottom: 0.9rem;
-    font-size: 0.86rem;
+    font-size: 0.88rem;
+    font-style: normal;
     line-height: 1.5;
   }
 
@@ -527,7 +532,7 @@
     margin: 0 0 0.95rem 0;
     color: #52525b;
     font-size: 0.96rem;
-    font-style: italic;
+    font-style: normal;
   }
 
   #rus-trainer-tilda-widget .cr-story-p {
@@ -699,13 +704,13 @@
       <img src="https://static.tildacdn.com/tild3262-3833-4637-b630-383836653332/__.png" alt="Insegnante Casa Russa">
     </div>
     <div class="cr-speech">
-      <div class="cr-kicker">CASA RUSSA A ROMA · LIVELLO A2+</div>
+      <div class="cr-kicker">CASA RUSSA A ROMA · LIVELLO А2</div>
       <p>Ciao! Prima lavora sul lessico (Esercizi 1 e 2), poi ascolta la notizia e svolgi l'esercizio di comprensione (Esercizio 3). Dopo aver controllato gli esercizi 1–3, si apriranno il testo completo della notizia e gli esercizi 4–6.</p>
       <div class="cr-sign">LA TUA INSEGNANTE</div>
     </div>
   </div>
 
-  <!-- Верхняя панель управления (без кнопки очистки) -->
+  <!-- Верхняя панель управления -->
   <div class="cr-toolbar">
     <div class="cr-tb-group">
       <button type="button" class="cr-btn" id="cr-font-dec" aria-label="Riduci testo">A−</button>
@@ -718,16 +723,21 @@
     </div>
   </div>
 
-  <!-- ЗАДАНИЕ 1 -->
+  <!-- ЗАДАНИЕ 1 (разделено на 2 части) -->
   <section class="cr-card" id="ex-1">
     <div class="cr-card-header">
       <span class="cr-num-badge">01</span>
       <div class="cr-title-wrap">
-        <h2 class="cr-card-title">Задание 1. Читаем слова и выражения (1–11) и выбираем значение (А–Л).</h2>
-        <p class="cr-card-sub">Abbina ciascuna parola o espressione (1–11) alla definizione corrispondente.</p>
+        <h2 class="cr-card-title">Задание 1. Читаем слова и выражения и выбираем значение.</h2>
       </div>
     </div>
-    <div id="ex1-list"></div>
+
+    <div class="cr-part-heading">Часть 1</div>
+    <div id="ex1-part1-list"></div>
+
+    <div class="cr-part-heading">Часть 2</div>
+    <div id="ex1-part2-list"></div>
+
     <div class="cr-card-footer">
       <span class="cr-mini-stat" id="ex1-stat">Corrette: 0 / 11 · Tentativi: 0</span>
       <button type="button" class="cr-btn cr-btn-primary" id="ex1-check">Controlla esercizio</button>
@@ -740,11 +750,10 @@
       <span class="cr-num-badge">02</span>
       <div class="cr-title-wrap">
         <h2 class="cr-card-title">Задание 2. Читаем фразы, выбираем слова из списка и пишем их в правильной форме.</h2>
-        <p class="cr-card-sub">Completa le frasi scegliendo o scrivendo la forma corretta delle parole della lista.</p>
       </div>
     </div>
     <div class="cr-word-bank">
-      <strong>Слова для справки:</strong> <em>милый, одевать / одеть, праздничный, конверт, здравоохранение, малыш, поддерживать, событие, многие, на память, условия.</em>
+      <strong>Слова для справки:</strong> милый, одевать / одеть, праздничный, конверт, здравоохранение, малыш, поддерживать, событие, многие, на память, условия.
     </div>
     <div class="cr-local-mode-bar">
       <span class="cr-local-mode-label">Modalità esercizio:</span>
@@ -776,7 +785,6 @@
       <span class="cr-num-badge">03</span>
       <div class="cr-title-wrap">
         <h2 class="cr-card-title">Задание 3. Слушаем текст и выбираем: это правда или неправда. Если это неправда — пишем правильный вариант.</h2>
-        <p class="cr-card-sub">Ascolta la notizia e indica se l'affermazione è vera (Правда) o falsa (Неправда). Se è falsa, scrivi la versione corretta.</p>
       </div>
     </div>
     <div id="ex3-list"></div>
@@ -813,7 +821,6 @@
         <span class="cr-num-badge">04</span>
         <div class="cr-title-wrap">
           <h2 class="cr-card-title">Задание 4. Читаем текст и выбираем правильный вариант (А, Б или В).</h2>
-          <p class="cr-card-sub">Leggi il testo e scegli la risposta corretta (А, Б o В).</p>
         </div>
       </div>
       <div id="ex4-list"></div>
@@ -829,7 +836,13 @@
         <span class="cr-num-badge">05</span>
         <div class="cr-title-wrap">
           <h2 class="cr-card-title">Задание 5. Заканчиваем фразы.</h2>
-          <p class="cr-card-sub">Completa ciascuna frase scegliendo la conclusione corretta dal testo.</p>
+        </div>
+      </div>
+      <div class="cr-local-mode-bar">
+        <span class="cr-local-mode-label">Modalità esercizio:</span>
+        <div class="cr-mode-switch">
+          <button type="button" class="cr-mode-btn active" data-ex5-mode="select">Scelta multipla</button>
+          <button type="button" class="cr-mode-btn" data-ex5-mode="input">Scrittura</button>
         </div>
       </div>
       <div id="ex5-list"></div>
@@ -845,7 +858,6 @@
         <span class="cr-num-badge">06</span>
         <div class="cr-title-wrap">
           <h2 class="cr-card-title">Задание 6. Представляем: вы — мама или папа малыша и были в больнице в городе Видное. Рассказываем другу о ситуации в больнице (5–7 фраз).</h2>
-          <p class="cr-card-sub">Immagina di essere la mamma o il papà del neonato in ospedale a Vidnoe. Racconta a un amico com'è andata (5–7 frasi), usando le espressioni qui sotto. Puoi scrivere qui la tua bozza (facoltativo).</p>
         </div>
       </div>
       <div class="cr-vocab-pills">
@@ -923,33 +935,84 @@
     return copy;
   }
 
-  // ДАННЫЕ ЗАДАНИЯ 1 (11 слов и значений А–Л)
-  const ex1Definitions = [
-    "А. Очень маленький ребёнок.",
-    "Б. Сфера медицины, больниц и врачей в стране или в регионе.",
-    "В. Большое количество людей; почти все, но не все.",
-    "Г. Небольшой, очень симпатичный и приятный (когда мы говорим о детях, животных, подарках).",
-    "Д. Важный момент или факт в жизни человека, семьи или страны (например, свадьба, день рождения, начало нового проекта).",
-    "Е. Думать, что идея хорошая, и помогать людям в её реализации.",
-    "Ж. Тёплая детская одежда без рукавов для зимы: в ней маленький ребёнок может спать или едет домой из больницы.",
-    "З. Когда мы хотим долго помнить этот день, это место или этого человека.",
-    "И. Давать ребёнку куртку, шапку или костюм и помогать ему, когда он не может сам.",
-    "К. Такой костюм или стол бывает в праздник (например, на Новый год или на день рождения).",
-    "Л. Всё, что есть для человека в больнице, в школе или дома (например, хорошие комнаты, удобные кровати, тепло и чистота)."
+  // ДАННЫЕ ЗАДАНИЯ 1 — ЧАСТЬ 1 (5 слов/выражений без нумерации и без букв)
+  const ex1Part1Defs = [
+    "Небольшой, очень симпатичный и приятный (когда мы говорим о детях, животных, подарках).",
+    "Давать ребёнку куртку, шапку или костюм и помогать ему, когда он не может сам.",
+    "Такой костюм или стол бывает в праздник (например, на Новый год или на день рождения).",
+    "Тёплая детская одежда без рукавов для зимы: в ней маленький ребёнок может спать или едет домой из больницы.",
+    "Сфера медицины, больниц и врачей в стране или в регионе."
   ];
 
-  const ex1Data = [
-    { prompt: "1. милый (котёнок, ребёнок)", answer: ex1Definitions[3], tip: "«Милый» = carino, tenero, simpatico (risposta Г)." },
-    { prompt: "2. одевать / одеть (кого?)", answer: ex1Definitions[8], tip: "«Одевать / одеть» = vestire qualcuno, aiutare a mettere i vestiti (risposta И)." },
-    { prompt: "3. праздничный (стол, костюм)", answer: ex1Definitions[9], tip: "«Праздничный» = festivo, delle feste (risposta К)." },
-    { prompt: "4. конверт (для маленького ребёнка)", answer: ex1Definitions[6], tip: "«Конверт для малыша» = sacco nanna / copertina imbottita per neonato (risposta Ж)." },
-    { prompt: "5. здравоохранение", answer: ex1Definitions[1], tip: "«Здравоохранение» = sanità, sistema sanitario (risposta Б)." },
-    { prompt: "6. малыш", answer: ex1Definitions[0], tip: "«Малыш» = bimbo piccolo, neonato (risposta А)." },
-    { prompt: "7. поддерживать (традицию, идею, друга)", answer: ex1Definitions[5], tip: "«Поддерживать» = sostenere, appoggiare (risposta Е)." },
-    { prompt: "8. событие", answer: ex1Definitions[4], tip: "«Событие» = evento, avvenimento importante (risposta Д)." },
-    { prompt: "9. многие (люди, родители)", answer: ex1Definitions[2], tip: "«Многие» = molti, tante persone (risposta В)." },
-    { prompt: "10. на память (сделать фото, купить сувенир)", answer: ex1Definitions[7], tip: "«На память» = per ricordo (risposta З)." },
-    { prompt: "11. условия (жизни, работы, в больнице)", answer: ex1Definitions[10], tip: "«Условия» = condizioni (risposta Л)." }
+  const ex1Part1Data = [
+    {
+      prompt: "милый (котёнок, ребёнок)",
+      answer: ex1Part1Defs[0],
+      tip: "«Милый» = carino, tenero, simpatico."
+    },
+    {
+      prompt: "одевать / одеть (ребёнка)",
+      answer: ex1Part1Defs[1],
+      tip: "«Одевать / одеть (ребёнка)» = vestire il bambino, aiutarlo a mettere i vestiti."
+    },
+    {
+      prompt: "праздничный (стол, костюм)",
+      answer: ex1Part1Defs[2],
+      tip: "«Праздничный» = festivo, delle feste."
+    },
+    {
+      prompt: "конверт (для маленького ребёнка)",
+      answer: ex1Part1Defs[3],
+      tip: "«Конверт для малыша» = sacco nanna / copertina imbottita per neonato."
+    },
+    {
+      prompt: "здравоохранение",
+      answer: ex1Part1Defs[4],
+      tip: "«Здравоохранение» = sanità, sistema sanitario."
+    }
+  ];
+
+  // ДАННЫЕ ЗАДАНИЯ 1 — ЧАСТЬ 2 (6 слов/выражений без нумерации и без букв)
+  const ex1Part2Defs = [
+    "Очень маленький ребёнок.",
+    "Думать, что идея хорошая, и помогать людям в её реализации.",
+    "Важный момент или факт в жизни человека, семьи или страны (например, свадьба, день рождения, начало нового проекта).",
+    "Большое количество людей; почти все, но не все.",
+    "Когда мы хотим долго помнить этот день, это место или этого человека.",
+    "Всё, что есть для человека в больнице, в школе или дома (например, хорошие комнаты, удобные кровати, тепло и чистота)."
+  ];
+
+  const ex1Part2Data = [
+    {
+      prompt: "малыш",
+      answer: ex1Part2Defs[0],
+      tip: "«Малыш» = bimbo piccolo, neonato."
+    },
+    {
+      prompt: "поддерживать (традицию, идею, друга)",
+      answer: ex1Part2Defs[1],
+      tip: "«Поддерживать» = sostenere, appoggiare."
+    },
+    {
+      prompt: "событие",
+      answer: ex1Part2Defs[2],
+      tip: "«Событие» = evento, avvenimento importante."
+    },
+    {
+      prompt: "многие (люди, родители)",
+      answer: ex1Part2Defs[3],
+      tip: "«Многие» = molti, tante persone."
+    },
+    {
+      prompt: "на память (сделать фото, купить сувенир)",
+      answer: ex1Part2Defs[4],
+      tip: "«На память» = per ricordo."
+    },
+    {
+      prompt: "условия (жизни, работы, в больнице)",
+      answer: ex1Part2Defs[5],
+      tip: "«Условия» = condizioni."
+    }
   ];
 
   // ДАННЫЕ ЗАДАНИЯ 2 (9 предложений, 10 пропусков)
@@ -1192,6 +1255,7 @@
 
   // Состояние тренажёра
   let ex2Mode = "select"; // "select" или "input"
+  let ex5Mode = "select"; // "select" или "input"
   const attempts = { ex1: 0, ex2: 0, ex3: 0, ex4: 0, ex5: 0 };
   const checkedFirstStage = { ex1: false, ex2: false, ex3: false };
   const stats = {
@@ -1231,13 +1295,14 @@
     return fb;
   }
 
-  // --- РЕНДЕР И ПРОВЕРКА ЗАДАНИЯ 1 ---
-  function renderEx1() {
-    const box = document.getElementById("ex1-list");
+  // --- РЕНДЕР И ПРОВЕРКА ЗАДАНИЯ 1 (Часть 1 и Часть 2) ---
+  function renderEx1Part(containerId, itemsArr, defsArr, partNum) {
+    const box = document.getElementById(containerId);
     box.innerHTML = "";
-    ex1Data.forEach(function(item, idx) {
+    itemsArr.forEach(function(item, idx) {
       const row = document.createElement("div");
       row.className = "cr-match-item";
+      row.dataset.part = String(partNum);
       row.dataset.idx = String(idx);
 
       const lbl = document.createElement("div");
@@ -1246,6 +1311,7 @@
 
       const sel = document.createElement("select");
       sel.className = "cr-wide-select";
+      sel.dataset.part = String(partNum);
       sel.dataset.idx = String(idx);
 
       const empty = document.createElement("option");
@@ -1253,7 +1319,7 @@
       empty.textContent = "";
       sel.appendChild(empty);
 
-      ex1Definitions.forEach(function(defText) {
+      shuffle(defsArr).forEach(function(defText) {
         const opt = document.createElement("option");
         opt.value = defText;
         opt.textContent = defText;
@@ -1275,21 +1341,23 @@
   document.getElementById("ex1-check").addEventListener("click", function() {
     attempts.ex1++;
     let ok = 0, err = 0;
-    document.querySelectorAll("#ex1-list .cr-match-item").forEach(function(row) {
+    document.querySelectorAll("#ex-1 .cr-match-item").forEach(function(row) {
+      const part = parseInt(row.dataset.part, 10);
       const idx = parseInt(row.dataset.idx, 10);
+      const itemData = part === 1 ? ex1Part1Data[idx] : ex1Part2Data[idx];
       const sel = row.querySelector("select");
       const oldFb = row.querySelector(".cr-feedback");
       if (oldFb) oldFb.remove();
       sel.classList.remove("ok", "err");
 
       if (!sel.value) return;
-      if (sel.value === ex1Data[idx].answer) {
+      if (sel.value === itemData.answer) {
         sel.classList.add("ok");
         ok++;
       } else {
         sel.classList.add("err");
         err++;
-        row.appendChild(makeFeedback(ex1Data[idx].tip));
+        row.appendChild(makeFeedback(itemData.tip));
       }
     });
     stats.ex1.ok = ok;
@@ -1453,7 +1521,7 @@
 
       const corrLbl = document.createElement("div");
       corrLbl.className = "cr-tf-corr-label";
-      corrLbl.textContent = "Напиши правильный вариант (facoltativo / per il report):";
+      corrLbl.textContent = "Напиши правильный вариант:";
 
       const corrInp = document.createElement("input");
       corrInp.type = "text";
@@ -1599,9 +1667,15 @@
     updateGlobalStats();
   });
 
-  // --- РЕНДЕР И ПРОВЕРКА ЗАДАНИЯ 5 (Заканчиваем фразы) ---
+  // --- РЕНДЕР И ПРОВЕРКА ЗАДАНИЯ 5 (Заканчиваем фразы: Scelta multipla / Scrittura) ---
+  const ex5SavedValues = {};
+
   function renderEx5() {
     const box = document.getElementById("ex5-list");
+    box.querySelectorAll("[data-ex5-idx]").forEach(function(el) {
+      ex5SavedValues[el.dataset.ex5Idx] = el.value;
+    });
+
     box.innerHTML = "";
     ex5Data.forEach(function(item, idx) {
       const row = document.createElement("div");
@@ -1612,32 +1686,63 @@
       lbl.className = "cr-match-prompt";
       lbl.textContent = item.start;
 
-      const sel = document.createElement("select");
-      sel.className = "cr-wide-select";
-      sel.dataset.idx = String(idx);
+      let field;
+      if (ex5Mode === "select") {
+        field = document.createElement("select");
+        field.className = "cr-wide-select";
+        const empty = document.createElement("option");
+        empty.value = "";
+        empty.textContent = "";
+        field.appendChild(empty);
 
-      const empty = document.createElement("option");
-      empty.value = "";
-      empty.textContent = "";
-      sel.appendChild(empty);
+        shuffle(ex5Endings).forEach(function(endText) {
+          const opt = document.createElement("option");
+          opt.value = endText;
+          opt.textContent = endText;
+          field.appendChild(opt);
+        });
+      } else {
+        field = document.createElement("input");
+        field.type = "text";
+        field.className = "cr-tf-corr-input";
+        field.autocomplete = "off";
+        field.spellcheck = false;
+      }
 
-      shuffle(ex5Endings).forEach(function(endText) {
-        const opt = document.createElement("option");
-        opt.value = endText;
-        opt.textContent = endText;
-        sel.appendChild(opt);
+      field.dataset.ex5Idx = String(idx);
+      if (ex5SavedValues[idx]) field.value = ex5SavedValues[idx];
+
+      field.addEventListener("input", function() {
+        ex5SavedValues[idx] = field.value;
+        field.classList.remove("ok", "err");
+        const fb = row.querySelector(".cr-feedback");
+        if (fb) setTimeout(function() { fb.remove(); }, 0);
       });
-
-      sel.addEventListener("change", function() {
-        sel.classList.remove("ok", "err");
+      field.addEventListener("change", function() {
+        ex5SavedValues[idx] = field.value;
+        field.classList.remove("ok", "err");
         const fb = row.querySelector(".cr-feedback");
         if (fb) setTimeout(function() { fb.remove(); }, 0);
       });
 
       row.appendChild(lbl);
-      row.appendChild(sel);
+      row.appendChild(field);
       box.appendChild(row);
     });
+  }
+
+  root.querySelectorAll("[data-ex5-mode]").forEach(function(btn) {
+    btn.addEventListener("click", function() {
+      ex5Mode = btn.dataset.ex5Mode;
+      root.querySelectorAll("[data-ex5-mode]").forEach(function(b) {
+        b.classList.toggle("active", b.dataset.ex5Mode === ex5Mode);
+      });
+      renderEx5();
+    });
+  });
+
+  function normEnding(s) {
+    return s.trim().toLowerCase().replace(/ё/g, "е").replace(/^[…\.]+/, "").replace(/[\.]+$/, "").trim();
   }
 
   document.getElementById("ex5-check").addEventListener("click", function() {
@@ -1645,17 +1750,18 @@
     let ok = 0, err = 0;
     document.querySelectorAll("#ex5-list .cr-match-item").forEach(function(row) {
       const idx = parseInt(row.dataset.idx, 10);
-      const sel = row.querySelector("select");
+      const field = row.querySelector("[data-ex5-idx]");
+      ex5SavedValues[idx] = field.value;
       const oldFb = row.querySelector(".cr-feedback");
       if (oldFb) oldFb.remove();
-      sel.classList.remove("ok", "err");
+      field.classList.remove("ok", "err");
 
-      if (!sel.value) return;
-      if (sel.value === ex5Data[idx].answer) {
-        sel.classList.add("ok");
+      if (!field.value.trim()) return;
+      if (normEnding(field.value) === normEnding(ex5Data[idx].answer)) {
+        field.classList.add("ok");
         ok++;
       } else {
-        sel.classList.add("err");
+        field.classList.add("err");
         err++;
         row.appendChild(makeFeedback(ex5Data[idx].tip));
       }
@@ -1673,7 +1779,7 @@
     const sumErr = stats.ex1.err + stats.ex2.err + stats.ex3.err + stats.ex4.err + stats.ex5.err;
 
     const lines = [];
-    lines.push("CASA RUSSA A ROMA · REPORT DETTAGLIATO (LIVELLO A2+)");
+    lines.push("CASA RUSSA A ROMA · REPORT DETTAGLIATO (LIVELLO А2)");
     lines.push("Tema: Самые милые подарки декабря");
     lines.push("======================================================================");
     lines.push("PUNTEGGIO TOTALE: " + sumOk + " / 41 (Errori: " + sumErr + ")");
@@ -1681,27 +1787,41 @@
     lines.push("");
 
     // Задание 1
-    lines.push("ЗАДАНИЕ 1. Слова и выражения (1–11)");
+    lines.push("ЗАДАНИЕ 1. Слова и выражения");
     lines.push("Punteggio: " + stats.ex1.ok + " / 11 | Errori: " + stats.ex1.err + " | Tentativo n.: " + attempts.ex1);
     lines.push("----------------------------------------------------------------------");
-    document.querySelectorAll("#ex1-list .cr-match-item").forEach(function(row) {
+    lines.push("[Часть 1]");
+    document.querySelectorAll("#ex1-part1-list .cr-match-item").forEach(function(row) {
       const idx = parseInt(row.dataset.idx, 10);
       const sel = row.querySelector("select");
       const userAns = sel.value || "[non risposto]";
-      const isOk = sel.value === ex1Data[idx].answer;
+      const isOk = sel.value === ex1Part1Data[idx].answer;
       const status = !sel.value ? "NON RISPOSTO" : (isOk ? "CORRETTO" : "ERRORE");
-      lines.push(ex1Data[idx].prompt);
+      lines.push(ex1Part1Data[idx].prompt);
       lines.push("  Risposta studente: " + userAns + " [" + status + "]");
       if (!isOk) {
-        lines.push("  Risposta corretta: " + ex1Data[idx].answer);
+        lines.push("  Risposta corretta: " + ex1Part1Data[idx].answer);
+      }
+    });
+    lines.push("[Часть 2]");
+    document.querySelectorAll("#ex1-part2-list .cr-match-item").forEach(function(row) {
+      const idx = parseInt(row.dataset.idx, 10);
+      const sel = row.querySelector("select");
+      const userAns = sel.value || "[non risposto]";
+      const isOk = sel.value === ex1Part2Data[idx].answer;
+      const status = !sel.value ? "NON RISPOSTO" : (isOk ? "CORRETTO" : "ERRORE");
+      lines.push(ex1Part2Data[idx].prompt);
+      lines.push("  Risposta studente: " + userAns + " [" + status + "]");
+      if (!isOk) {
+        lines.push("  Risposta corretta: " + ex1Part2Data[idx].answer);
       }
     });
     lines.push("");
 
     // Задание 2
-    const modeLabel = ex2Mode === "select" ? "Scelta multipla (выбор из списка)" : "Scrittura (ручной ввод)";
+    const mode2Label = ex2Mode === "select" ? "Scelta multipla (выбор из списка)" : "Scrittura (ручной ввод)";
     lines.push("ЗАДАНИЕ 2. Слова в правильной форме");
-    lines.push("Modalità attuale: " + modeLabel);
+    lines.push("Modalità attuale: " + mode2Label);
     lines.push("Punteggio: " + stats.ex2.ok + " / 10 | Errori: " + stats.ex2.err + " | Tentativo n.: " + attempts.ex2);
     lines.push("----------------------------------------------------------------------");
     ex2Data.forEach(function(item, itemIdx) {
@@ -1765,15 +1885,18 @@
     lines.push("");
 
     // Задание 5
+    const mode5Label = ex5Mode === "select" ? "Scelta multipla (выбор из списка)" : "Scrittura (ручной ввод)";
     lines.push("ЗАДАНИЕ 5. Заканчиваем фразы");
+    lines.push("Modalità attuale: " + mode5Label);
     lines.push("Punteggio: " + stats.ex5.ok + " / 6 | Errori: " + stats.ex5.err + " | Tentativo n.: " + attempts.ex5);
     lines.push("----------------------------------------------------------------------");
     document.querySelectorAll("#ex5-list .cr-match-item").forEach(function(row) {
       const idx = parseInt(row.dataset.idx, 10);
-      const sel = row.querySelector("select");
-      const userAns = sel.value || "[non risposto]";
-      const isOk = sel.value === ex5Data[idx].answer;
-      const status = !sel.value ? "NON RISPOSTO" : (isOk ? "CORRETTO" : "ERRORE");
+      const field = row.querySelector("[data-ex5-idx]");
+      const raw = (field.value || "").trim();
+      const userAns = raw || "[non risposto]";
+      const isOk = normEnding(raw) === normEnding(ex5Data[idx].answer);
+      const status = !raw ? "NON RISPOSTO" : (isOk ? "CORRETTO" : "ERRORE");
       lines.push(ex5Data[idx].start);
       lines.push("  Risposta studente: " + userAns + " [" + status + "]");
       if (!isOk) {
@@ -1806,7 +1929,8 @@
   document.getElementById("cr-bottom-report").addEventListener("click", generateAndDownloadReport);
 
   // Инициализация
-  renderEx1();
+  renderEx1Part("ex1-part1-list", ex1Part1Data, ex1Part1Defs, 1);
+  renderEx1Part("ex1-part2-list", ex1Part2Data, ex1Part2Defs, 2);
   renderEx2();
   renderEx3();
   renderEx4();
